@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vesikam: Biyometrik Vesikalık</title>
+<meta name="description" content="Evde biyometrik vesikalık: yüz ortalanır, fon beyaz yapılır, 50×60 ve 35×45 ölçüsünde kırpılır. Reklamsız, abonelik yok.">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 108 108' xmlns='http://www.w3.org/2000/svg'><rect width='108' height='108' rx='24' fill='%232E4A8C'/><rect x='35' y='28' width='38' height='52' rx='3' fill='%23FFFFFF'/><circle cx='54' cy='44' r='9' fill='%232E4A8C'/><path d='M39 76V67a11 11 0 0 1 11-11h8a11 11 0 0 1 11 11v9z' fill='%232E4A8C'/><path d='M28 34V22h12M80 34V22H68M28 74v12h12M80 74v12H68' stroke='%23FFC83D' stroke-width='4.5' fill='none' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#111827,#e6eaf2);--soft:light-dark(#4b5563,#a3acbd);--rule:light-dark(#e2e6ee,#252d40);--blue:light-dark(#1f4e8c,#93b4e6);--bluebg:light-dark(#e8eef8,#111c33);--amber:light-dark(#b45309,#fbbf24);--no:light-dark(#c2410c,#fb8a5c);--panel:light-dark(#f6f8fb,#121a2c)}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+.read{max-width:68ch}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--blue);text-decoration:none}
+.brand svg{width:30px;height:30px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a,a{color:var(--blue)}nav a{text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 12px}
+.lead{font-size:19px;color:var(--soft);margin:0;max-width:60ch}
+.lead b{color:var(--ink)}
+.date{font-size:14px;color:var(--soft);margin-top:14px}
+h2{font-size:22px;letter-spacing:-.01em;line-height:1.25;margin:44px 0 10px}
+h3{font-size:17px;margin:26px 0 6px}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:0 0 14px}
+li{margin-bottom:6px}
+.scroll{overflow-x:auto;margin:6px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--soft)}
+td:first-child{font-weight:600}
+.note{background:var(--panel);border-left:3px solid var(--blue);padding:14px 18px;border-radius:0 10px 10px 0;margin:8px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:18px}
+.card b{display:block;margin-bottom:4px}
+.card span{color:var(--soft);font-size:15px}
+.pill{display:inline-block;background:var(--bluebg);color:var(--blue);font-size:14px;font-weight:500;padding:6px 11px;border-radius:999px;margin:0 6px 8px 0}
+details{border-bottom:1px solid var(--rule);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+details p,details ul{margin-top:10px}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="top"><a class="brand" href="./">
+      <svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="24" fill="#2E4A8C"/><rect x="35" y="28" width="38" height="52" rx="3" fill="#FFFFFF"/><circle cx="54" cy="44" r="9" fill="#2E4A8C"/><path d="M39 76V67a11 11 0 0 1 11-11h8a11 11 0 0 1 11 11v9z" fill="#2E4A8C"/><path d="M28 34V22h12M80 34V22H68M28 74v12h12M80 74v12H68" stroke="#FFC83D" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg>
+      Vesikam
+    </a><nav><a href="./">Uygulama</a><a href="./gizlilik/">Gizlilik politikası</a><a href="./destek/">Destek</a></nav></div>
+    <h1>Evde biyometrik vesikalık</h1>
+    <p class="lead"><b>Fotoğrafını çek; yüzün ortalanır, fon beyaz yapılır,</b> kimlik, pasaport, ehliyet ve vize ölçüsünde kırpılır. Reklam yok, abonelik yok; fotoğrafın telefonundan çıkmaz.</p>
+  </div>
+</header>
+<main class="band" style="padding-top:0">
+  <div class="wrap read">
+    <p><a href="https://play.google.com/store/apps/details?id=com.vesikam.app"><b>Google Play'den indir</b></a> · Android · Reklamsız · Abonelik yok · Hesap gerekmez</p>
+    <div class="cards">
+      <div class="card"><b>Yüz otomatik ortalanır</b><span>Baş, ölçüye uygun oranda ve ortada olacak şekilde kırpılır. Hafif eğik baş düzeltilir.</span></div>
+      <div class="card"><b>Fon beyaz yapılır</b><span>Arka plan telefonda ayrılır ve beyaza çevrilir.</span></div>
+      <div class="card"><b>Kontrol listesi</b><span>Gözler açık mı, kameraya bakıyor mu, yüzde gölge var mı, saçın üstü kesik mi: çekimden hemen sonra görürsün.</span></div>
+      <div class="card"><b>Baskıya hazır</b><span>Tek dijital fotoğraf, 10×15 fotoğraf kâğıdı sayfası ya da gerçek boyutta A4 PDF.</span></div>
+    </div>
+    <h2>Ölçüler</h2>
+    <ul>
+      <li><b>50 × 60 mm:</b> Türkiye kimlik kartı, pasaport ve ehliyet başvurularında istenen biyometrik fotoğraf ölçüsü. Resmî kurallar: <a href="https://www.nvi.gov.tr/istanbul/biyometrik-fotograf-nasil-olmalidir">nvi.gov.tr – Biyometrik fotoğraf nasıl olmalıdır?</a></li>
+      <li><b>35 × 45 mm:</b> birçok ülkenin vize fotoğrafı ölçüsü. Kurallar ülkeye göre değişir; başvurduğun konsolosluğun istediği ölçüyü kontrol et.</li>
+    </ul>
+    <h2>Ücret</h2>
+    <p>Çekim, otomatik kırpma, beyaz fon, kontroller ve önizleme ücretsizdir; sonucu satın almadan önce görürsün. Fotoğrafı kaydetmek, paylaşmak ve baskı sayfaları için <b>Vesikam Pro</b> bir kez ödenir; abonelik, otomatik yenileme ve reklam yoktur.</p>
+    <div class="note">Vesikam bağımsız bir uygulamadır; Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü ya da herhangi bir kamu kurumuyla bağlantısı yoktur. Fotoğrafın kabulüne başvurduğun kurum karar verir; otomatik kontroller yardımcıdır, garanti değildir.</div>
+  </div>
+</main>
+<footer class="band">
+  <div class="wrap">Vesikam: Biyometrik Vesikalık · Geliştirici: İbrahim Emre Polat · <a href="mailto:ibrahimemrepolat@gmail.com">ibrahimemrepolat@gmail.com</a> · Son güncelleme 7 Aralık 2026</div>
+</footer>
+</body>
+</html>
